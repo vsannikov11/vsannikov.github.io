@@ -7,7 +7,7 @@
 :root {
   --bg: #0f0f0f;
   --surface: #1a1a1a;
-  --accent: #7c6af7;
+  --accent: #dc2626;
   --text: #e8e8e8;
   --muted: #888;
   --max-w: 900px;
@@ -142,10 +142,72 @@ h2 {
   margin-bottom: 1rem;
 }
 
+/* Japanese phrase interlude (between hero and about) */
+.jp-interlude {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 12rem;
+  text-align: center;
+}
+
+/* Japanese phrase block */
+.jp-phrase {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1.8rem;
+}
+
+.jp-kanji {
+  font-size: 2.6rem;
+  font-weight: 300;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.jp-romaji {
+  font-size: 0.78rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.jp-meaning {
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  font-style: italic;
+}
+
 /* Contact */
 #contact p {
   color: var(--muted);
   font-size: 1.05rem;
+}
+
+/* Geometric side decorations */
+.chat-side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 180px;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.chat-left  { left: 0; }
+.chat-right { right: 0; }
+
+.geo-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 1280px) {
+  .chat-side { display: none; }
 }
 
 /* Footer */
